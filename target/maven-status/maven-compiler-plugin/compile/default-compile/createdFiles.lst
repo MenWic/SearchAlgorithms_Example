@@ -1,0 +1,4 @@
+org\menwic\search_algorithms\BinarySearch.class
+org\menwic\search_algorithms\SearchAlgorithms.class
+org\menwic\search_algorithms\SearchResult.class
+org\menwic\search_algorithms\SequentialSearch.class
